@@ -38,6 +38,7 @@ RUN apt-get update \
     rsync \
     tzdata \
     unzip \
+    zstd \
   && apt-get clean \
   && rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/* \
   && ln -s /usr/bin/createrepo_c /usr/bin/createrepo
